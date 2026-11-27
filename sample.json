@@ -1,0 +1,50 @@
+{
+  "targets_ev": [
+    2,
+    -2,
+    0
+  ],
+  "tolerance_ev": 0.15,
+  "frames": [
+    {
+      "file": "harbor_04",
+      "scene": "Harbor",
+      "ev": 2.12
+    },
+    {
+      "file": "harbor_03",
+      "scene": "Harbor",
+      "ev": 2.05
+    },
+    {
+      "file": "harbor_02",
+      "scene": "Harbor",
+      "ev": -0.04
+    },
+    {
+      "file": "harbor_01",
+      "scene": "Harbor",
+      "ev": -2.03
+    },
+    {
+      "file": "harbor_05",
+      "scene": "Harbor",
+      "ev": -0.8
+    },
+    {
+      "file": "cedar_01",
+      "scene": "Cedar",
+      "ev": -2.21
+    },
+    {
+      "file": "cedar_02",
+      "scene": "Cedar",
+      "ev": 0.06
+    },
+    {
+      "file": "cedar_03",
+      "scene": "Cedar",
+      "ev": 2.02
+    }
+  ]
+}

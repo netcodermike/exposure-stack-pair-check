@@ -1,0 +1,77 @@
+{
+  "command": [
+    "{python}",
+    "app.py"
+  ],
+  "expected": {
+    "scene_count": 2,
+    "complete_stacks": 1,
+    "frame_count": 8,
+    "stacks": [
+      {
+        "scene": "Cedar",
+        "missing_ev": [
+          -2.0
+        ],
+        "matched": [
+          {
+            "target_ev": 0.0,
+            "file": "cedar_02",
+            "observed_ev": 0.06,
+            "offset_ev": 0.06
+          },
+          {
+            "target_ev": 2.0,
+            "file": "cedar_03",
+            "observed_ev": 2.02,
+            "offset_ev": 0.02
+          }
+        ],
+        "extra": [],
+        "outside_tolerance": [
+          {
+            "file": "cedar_01",
+            "ev": -2.21
+          }
+        ]
+      },
+      {
+        "scene": "Harbor",
+        "missing_ev": [],
+        "matched": [
+          {
+            "target_ev": -2.0,
+            "file": "harbor_01",
+            "observed_ev": -2.03,
+            "offset_ev": -0.03
+          },
+          {
+            "target_ev": 0.0,
+            "file": "harbor_02",
+            "observed_ev": -0.04,
+            "offset_ev": -0.04
+          },
+          {
+            "target_ev": 2.0,
+            "file": "harbor_03",
+            "observed_ev": 2.05,
+            "offset_ev": 0.05
+          }
+        ],
+        "extra": [
+          {
+            "target_ev": 2.0,
+            "file": "harbor_04",
+            "observed_ev": 2.12
+          }
+        ],
+        "outside_tolerance": [
+          {
+            "file": "harbor_05",
+            "ev": -0.8
+          }
+        ]
+      }
+    ]
+  }
+}
