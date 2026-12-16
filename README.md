@@ -19,3 +19,7 @@ Supply the relative exposure offsets from your catalog or camera notes around ea
 ## Verify
 
 Run `python check.py` with Python 3.11 or newer after the build step when applicable. The check verifies the bundled scenario and confirms that an invalid input returns an error.
+
+## Additional JSON output
+
+Lists scenes missing one or more bracket exposures. Look for `reshoot_scenes` in the JSON report. Input files can include a UTF-8 byte order mark.

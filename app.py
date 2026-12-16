@@ -62,7 +62,8 @@ def analyze(data):
         stacks.append({"scene": scene, "missing_ev": missing, "matched": matches, "extra": extras,
                        "outside_tolerance": sorted(outside, key=lambda frame: frame["file"])})
 
-    return {"scene_count": len(stacks), "complete_stacks": sum(not stack["missing_ev"] for stack in stacks),
+    return {"reshoot_scenes": [s["scene"] for s in stacks if s["missing_ev"]],
+            "scene_count": len(stacks), "complete_stacks": sum(not stack["missing_ev"] for stack in stacks),
             "frame_count": len(frames), "stacks": stacks}
 
 if __name__ == "__main__":
@@ -71,7 +72,7 @@ if __name__ == "__main__":
     import sys
     try:
         path, = sys.argv[1:]
-        result = analyze(json.loads(Path(path).read_text(encoding="utf-8")))
+        result = analyze(json.loads(Path(path).read_text(encoding="utf-8-sig")))
         print(json.dumps(result, ensure_ascii=True, allow_nan=False))
     except (OSError, ValueError, TypeError, KeyError, AttributeError, OverflowError) as error:
         print(f"Invalid input: {error}", file=sys.stderr)
